@@ -38,4 +38,4 @@ Steps for running ZStruct2:
 **_Step 1: Copy optimized reactant geometries to respective react.xyz files._**
 
 Setup should look as follows:
-[a relative link](ZStruct/react1.xyz)
+[reactant1.xyz](https://github.com/ZimmermanGroup/ZStruct/blob/master/react1.xyz)
