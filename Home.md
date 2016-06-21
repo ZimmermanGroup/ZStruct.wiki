@@ -11,7 +11,7 @@ The files you will find are as follows:
 
 (## in file name refers to a number. e.g, 0001)
 
-
+| | | 
 |----------|:-------------:|
 | col 1 is |  left-aligned |
 | col 2 is |    centered   |
