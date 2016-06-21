@@ -11,7 +11,7 @@ The files you will find are as follows:
 
 (## in file name refers to a number. e.g, 0001)
 
-| | | 
+| File | Description | 
 |:----------:|:-------------|
 | frozen##.xyz | Atoms 1-N (N=number of atoms) for reactant ##. Reactive atom numbers are deleted from the file. Atoms listed in file are considered frozen (unreactive) |
 | gfstringq.exe | Executable for growing string |
@@ -109,8 +109,3 @@ The isomers file can be opened in the terminal to look at all of the ISOMERS fil
 * Each file will share the same number label, which matches the ISOMERS/initial file that was used to generate the string and nodes.
 * ./status can be used to check the status of strings during and after a GSM calculation
 * Stringfiles can then be opened and analyzed in Molden or other molecular structure visualization software.
-
-
-
-
-
