@@ -12,7 +12,7 @@ The files you will find are as follows:
 (## in file name refers to a number. e.g, 0001)
 
 | | | 
-|:----------:|:-------------:|
+|:----------:|:-------------|
 | frozen##.xyz | Atoms 1-N (N=number of atoms) for reactant ##. Reactive atom numbers are deleted from the file. Atoms listed in file are considered frozen (unreactive) |
 | gfstringq.exe | Executable for growing string |
 | gscreate | Creates input for growing string |
@@ -30,3 +30,10 @@ The files you will find are as follows:
 | status | Executable that prints out current status of growing string run output, including information about energies, gradients, and success or failure of a TS finding calculation (see “Surface growing string” > “analyzing output” for more details) |
 | zstruct.exe | Zstruct2 executable |
 | zstruct.qsh | Script to submit ZStruct2 |
+
+An example ZStruct2 calculation can be found “”. The calculations were ran for a reaction between cisplatin, methane, and water.
+
+Steps for running ZStruct2:
+
+###Step 1: Copy optimized reactant geometries to respective react.xyz files. Setup should look as follows:
+ZStruct/react1.xyz
