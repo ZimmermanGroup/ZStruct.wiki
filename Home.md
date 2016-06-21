@@ -5,7 +5,7 @@ Required input:
 * Optimized reactant structures (see “Molecular growing string” > “geometry optimization” tutorial)
 * Reactive atoms on each reactant
 * Level of theory needed for the calculations
-Example input files can be found here:
+Example input files can be found [here](https://github.com/ZimmermanGroup/ZStruct):
 
 The files you will find are as follows:
 
@@ -31,7 +31,7 @@ The files you will find are as follows:
 | zstruct.exe | Zstruct2 executable |
 | zstruct.qsh | Script to submit ZStruct2 |
 
-An example ZStruct2 calculation can be found “”. The calculations were ran for a reaction between cisplatin, methane, and water.
+An example ZStruct2 calculation can be found [here](https://github.com/ZimmermanGroup/ZStruct/tree/master/example). The calculations were ran for a reaction between cisplatin, methane, and water.
 
 Steps for running ZStruct2:
 
@@ -87,7 +87,7 @@ Setup should look as follows:
 * GSMDATA_sub (located in the main directory where react.xyz files are located)
     * Contains a reference for which ISOMERS/initial files correspond to which reactant pairs
     * 0 corresponds to react1, 1 corresponds to react 2 and so on.
-    * -1 means that no ISOMERS/initial file was generated for reactant or pair [GSMDATA_sub]()
+    * -1 means that no ISOMERS/initial file was generated for reactant or pair [GSMDATA_sub](https://github.com/ZimmermanGroup/ZStruct/blob/master/example/GSMDATA_sub)
 * Progress.log (located in the main directory where react.xyz files are located)
     * Contains information regarding the alignments of reactants when one reactant contains a metal center.
 
