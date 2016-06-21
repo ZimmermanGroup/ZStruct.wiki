@@ -39,3 +39,48 @@ Steps for running ZStruct2:
 
 Setup should look as follows:
 [reactant1.xyz](https://github.com/ZimmermanGroup/ZStruct/blob/master/react1.xyz)
+
+**_Step 2: Generate frozen.xyz files for each reactant using the makefrozen executable._** [makefrozen](https://github.com/ZimmermanGroup/ZStruct/blob/master/makefrozen)
+
+* alter the name “frozen.xyz” to the correct “frozen#.xyz” name
+* alter the a=15 value to reflect the correct number of total atoms
+
+**_Step 3: Edit the frozen.xyz files so that they only contain the frozen atoms for each respective reactant._** [frozen1.xyz](https://github.com/ZimmermanGroup/ZStruct/blob/master/frozen1.xyz)
+
+* The example above has a reactant with 11 atoms.
+* Atoms 1,2, and 4 are considered reactive and have been deleted from the file
+
+**_Step 4: Check the inpfileq file._**
+* Ensure that the parameters specified are correct for your calculation
+* Normally these parameters should not need to be altered
+
+**_Step 5: Check the LIMITS file_**
+
+* Make sure that every atom in your reactants is listed
+* Ensure that the maximum and minimum number of connections are reasonable
+* Make sure that the maximum number of atoms (bottom line) is larger than the total number of atoms in your reactant structures combined. [LIMITS](https://github.com/ZimmermanGroup/ZStruct/blob/master/LIMITS)
+* In the file (shown above) the elements are listed followed by the minimum then maximum number of connections allowed for that element.
+* The bottom lines contain the maximum number of atoms ZStruct2 will put into an initial#.xyz file.
+
+**_Step 6: Check the qstart file._**
+* Check that the functional, basis set, and ECP settings are all correct.
+* The level of theory used should match the levels of theory used for geometry optimizations.
+
+**_Step 7: Submit zstruct.qsh._**
+
+* You can edit the file to change the name associated with the job in the queue as well as walltime etc.
+* Once this is ran the input for DFT optimizations will be generated in the scratch directory
+
+**_Step 8: Edit the reactdftX files in the scratch directory._**
+
+* DFT optimization input is generated for each reactant in the scratch directory.
+Edit each file to make sure that the level of theory in the input file matches that used in the qstart file
+Step 9: Run the qmake_dft executable and run the DFT optimizations
+
+By running qmake_dft the script to submit DFT optimizations will be generated in the scratch directory
+Edit the submit script to reflect the correct walltime, number of processors etc.
+Submit the DFT optimizations to the queue.
+Once the optimizations are complete ZStruct2 will run and generate files.
+
+
+
