@@ -41,12 +41,10 @@ Setup should look as follows:
 [reactant1.xyz](https://github.com/ZimmermanGroup/ZStruct/blob/master/react1.xyz)
 
 **_Step 2: Generate frozen.xyz files for each reactant using the makefrozen executable._** [makefrozen](https://github.com/ZimmermanGroup/ZStruct/blob/master/makefrozen)
-
 * alter the name “frozen.xyz” to the correct “frozen#.xyz” name
 * alter the a=15 value to reflect the correct number of total atoms
 
 **_Step 3: Edit the frozen.xyz files so that they only contain the frozen atoms for each respective reactant._** [frozen1.xyz](https://github.com/ZimmermanGroup/ZStruct/blob/master/frozen1.xyz)
-
 * The example above has a reactant with 11 atoms.
 * Atoms 1,2, and 4 are considered reactive and have been deleted from the file
 
@@ -55,7 +53,6 @@ Setup should look as follows:
 * Normally these parameters should not need to be altered
 
 **_Step 5: Check the LIMITS file_**
-
 * Make sure that every atom in your reactants is listed
 * Ensure that the maximum and minimum number of connections are reasonable
 * Make sure that the maximum number of atoms (bottom line) is larger than the total number of atoms in your reactant structures combined. [LIMITS](https://github.com/ZimmermanGroup/ZStruct/blob/master/LIMITS)
@@ -67,20 +64,53 @@ Setup should look as follows:
 * The level of theory used should match the levels of theory used for geometry optimizations.
 
 **_Step 7: Submit zstruct.qsh._**
-
 * You can edit the file to change the name associated with the job in the queue as well as walltime etc.
 * Once this is ran the input for DFT optimizations will be generated in the scratch directory
 
 **_Step 8: Edit the reactdftX files in the scratch directory._**
-
 * DFT optimization input is generated for each reactant in the scratch directory.
-Edit each file to make sure that the level of theory in the input file matches that used in the qstart file
-Step 9: Run the qmake_dft executable and run the DFT optimizations
+* Edit each file to make sure that the level of theory in the input file matches that used in the qstart file
 
-By running qmake_dft the script to submit DFT optimizations will be generated in the scratch directory
-Edit the submit script to reflect the correct walltime, number of processors etc.
-Submit the DFT optimizations to the queue.
-Once the optimizations are complete ZStruct2 will run and generate files.
+**_Step 9: Run the qmake_dft executable and run the DFT optimizations._**
+* By running qmake_dft the script to submit DFT optimizations will be generated in the scratch directory
+* Edit the submit script to reflect the correct walltime, number of processors etc.
+* Submit the DFT optimizations to the queue.
+* Once the optimizations are complete ZStruct2 will run and generate files.
+
+**_Step 10: Check ZStruct2 output files._**
+* ISOMERS# files will be generated (in the scratch directory)
+    *These files contain the driving coordinates for each respective change in connectivity that can occur.
+    *One ISOMERS file for each combination of connectivity changes that could occur based on connection limits in the LIMITS file.
+* Initial files will be generated (in the scratch directory)
+    * For each ISOMERS file a corresponding initial.xyz is generated.
+    * These files contain the aligned reactants based on which atoms are being added together in bimolecular reactions.
+* GSMDATA_sub (located in the main directory where react.xyz files are located)
+    * Contains a reference for which ISOMERS/initial files correspond to which reactant pairs
+    * 0 corresponds to react1, 1 corresponds to react 2 and so on.
+    * -1 means that no ISOMERS/initial file was generated for reactant or pair [GSMDATA_sub]()
+* Progress.log (located in the main directory where react.xyz files are located)
+    * Contains information regarding the alignments of reactants when one reactant contains a metal center.
+
+The scripts makeIsomerText and makeInitialText can be used to generate files which put all of the ISOMERS or initial.xyz files into a single file.
+
+The isomers file can be opened in the terminal to look at all of the ISOMERS files in succession.The initial file can be opened in Molden to look at how the initial structures align (see workstation setup to learn how to access Molden)
+
+**_Step 11: Run the qmake_gsm executable and run the growing string._**
+* By running qmake_gsm the script to submit gsm calculations will be generated in the scratch directory
+* Edit the submit script to reflect the correct walltime, number of processors, etc.
+* Also specify which ISOMERS/initial files you want to run strings for.
+* Submit the gsm optimization to the queue
+* Once the optimizations are complete qchem will generate the stringfiles and corresponding output files for each string.
+
+**_Step 12: Check the stringfiles and corresponding output files._**
+* Qchem and GSM will produce stringfiles for each ISOMERS/initial file submitted to qchem
+* Paragsm files for each string will be generated – these contain information from the qchem run
+* Various other files corresponding to string nodes will also be generated.
+* Each file will share the same number label, which matches the ISOMERS/initial file that was used to generate the string and nodes.
+* ./status can be used to check the status of strings during and after a GSM calculation
+* Stringfiles can then be opened and analyzed in Molden or other molecular structure visualization software.
+
+
 
 
 
