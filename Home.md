@@ -35,5 +35,7 @@ An example ZStruct2 calculation can be found “”. The calculations were ran f
 
 Steps for running ZStruct2:
 
-###Step 1: Copy optimized reactant geometries to respective react.xyz files. Setup should look as follows:
-ZStruct/react1.xyz
+**_Step 1: Copy optimized reactant geometries to respective react.xyz files._**
+
+Setup should look as follows:
+[a relative link](ZStruct/react1.xyz)
