@@ -112,3 +112,8 @@ The isomers file can be opened in the terminal to look at all of the ISOMERS fil
 * Each file will share the same number label, which matches the ISOMERS/initial file that was used to generate the string and nodes.
 * ./status can be used to check the status of strings during and after a GSM calculation
 * Stringfiles can then be opened and analyzed in Molden or other molecular structure visualization software.
+
+## References
+
+1. P. M. Zimmerman, “Automated Discovery of Chemically Reasonable Elementary Reaction Steps,” Journal of Computational Chemistry, 34(16), 1385-1392 (2013).
+1. P. M. Zimmerman, “Navigating Molecular Space for Reaction Mechanisms: An Efficient, Automated Procedures,” Molecular Simulation, 41, 43-54 (2015).
