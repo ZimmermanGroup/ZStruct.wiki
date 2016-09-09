@@ -1,5 +1,5 @@
 1. [Step 1: Copy optimized reactant geometries to respective react.xyz files](#step-1-copy-optimized-reactant-geometries-to-respective-reactxyz-files)
-1. [Step 2: Generate frozen.xyz files for each reactant using the makefrozen executable](#step-2-generate-frozenxyz-files-for-each-reactant-using-the-makefrozen-executable)
+1. [Step 2: Generate frozen.xyz files for each reactant using the makefrozen executable](#step-2-generate-frozen.xyz-files-for-each-reactant-using-the-makefrozen-executable)
 1. [Step 3: Edit the frozen.xyz files so that they only contain the frozen atoms for each respective reactant](#step-3-edit-the-frozenxyz-files-so-that-they-only-contain-the-frozen-atoms-for-each-respective-reactant)
 1. [Step 4: Check the inpfileq file.
 1. [Step 5: Check the LIMITS file
