@@ -3,9 +3,9 @@
     + [Step 2: Generate frozen.xyz files for each reactant using the makefrozen executable](#step-2-generate-frozenxyz-files-for-each-reactant-using-the-makefrozen-executable)
     + [Step 3: Edit the frozen.xyz files so that they only contain the frozen atoms for each respective reactant](#step-3-edit-the-frozenxyz-files-so-that-they-only-contain-the-frozen-atoms-for-each-respective-reactant)
     + [Step 4: Check the inpfileq file](#step-4-check-the-inpfileq-file)
-    + [Step 5: Check the LIMITS file](#step-5-check-the-LIMITS-file)
-    + [Step 6: Check the qstart file](#step-6-Check-the-qstart-file)
-    + [Step 7: Submit zstruct.qsh](#step-7-Submit-zstructqsh)
+    + [Step 5: Check the LIMITS file](#step-5-check-the-limits-file)
+    + [Step 6: Check the qstart file](#step-6-check-the-qstart-file)
+    + [Step 7: Submit zstruct.qsh](#step-7-submit-zstructqsh)
     + [Step 8: Edit the reactdftX files in the scratch directory](#step-8-edit-the-reactdftx-files-in-the-scratch-directory)
     + [Step 9: Run the qmake_dft executable and run the DFT optimizations](#step-9-run-the-qmake_dft-executable-and-run-the-dft-optimizations)
 1. [Step 10: Check ZStruct2 output files.
