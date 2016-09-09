@@ -1,3 +1,5 @@
+1. [Overview](#overview)
+1. [Installation](#installation)
 1. Initial Setup
     + [Step 1: Copy optimized reactant geometries to respective react.xyz files](#step-1-copy-optimized-reactant-geometries-to-respective-reactxyz-files)
     + [Step 2: Generate frozen.xyz files for each reactant using the makefrozen executable](#step-2-generate-frozenxyz-files-for-each-reactant-using-the-makefrozen-executable)
@@ -8,6 +10,9 @@
     + [Step 7: Submit zstruct.qsh](#step-7-submit-zstructqsh)
     + [Step 8: Edit the reactdftX files in the scratch directory](#step-8-edit-the-reactdftx-files-in-the-scratch-directory)
     + [Step 9: Run the qmake_dft executable and run the DFT optimizations](#step-9-run-the-qmake_dft-executable-and-run-the-dft-optimizations)
-1. [Step 10: Check ZStruct2 output files.
-1. [Step 11: Run the qmake_gsm executable and run the growing string.
-1. [Step 12: Check the stringfiles and corresponding output files.
+    + [Step 10: Check ZStruct2 output files](#step-10-check-zstruct2-output-files)
+    + [Step 11: Run the qmake_gsm executable and run the growing string](#step-11-run-the-qmake_gsm-executable-and-run-the-growing-string)
+    + [Step 12: Check the stringfiles and corresponding output files](#step-12-check-the-stringfiles-and-corresponding-output-files)
+1. [Troubleshooting and FAQS](#troubleshooting-and-faqs)
+1. [References](#references)
+1. [External links](#external-links)
