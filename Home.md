@@ -34,12 +34,12 @@ An example ZStruct2 calculation can be found [here](https://github.com/Zimmerman
 
 Steps for running ZStruct2:
 
-**_Step 1: Copy optimized reactant geometries to respective react.xyz files_**
+### **_Step 1: Copy optimized reactant geometries to respective react.xyz files_**
 
 Setup should look as follows:
 [reactant1.xyz](https://github.com/ZimmermanGroup/ZStruct/blob/master/react1.xyz)
 
-**_Step 2: Generate frozen.xyz files for each reactant using the makefrozen executable_** 
+### **_Step 2: Generate frozen.xyz files for each reactant using the makefrozen executable_** 
 
 [makefrozen](https://github.com/ZimmermanGroup/ZStruct/blob/master/makefrozen)
 * alter the name “frozen.xyz” to the correct “frozen#.xyz” name
