@@ -1,4 +1,30 @@
+# Welcome to the ZStruct-2 wiki!
 
+1. Overview
+1. Installation
+1. Initial Setup
+    + Step 1: Copy optimized reactant geometries to respective react.xyz files
+    + Step 2: Generate frozen.xyz files for each reactant using the makefrozen executable
+    + Step 3: Edit the frozen.xyz files so that they only contain the frozen atoms for each respective reactant
+    + Step 4: Check the inpfileq file
+    + Step 5: Check the LIMITS file
+    + Step 6: Check the qstart file
+    + Step 7: Submit zstruct.qsh
+    + Step 8: Edit the reactdftX files in the scratch directory
+    + Step 9: Run the qmake_dft executable and run the DFT optimizations
+    + Step 10: Check ZStruct2 output files
+    + Step 11: Run the qmake_gsm executable and run the growing string
+    + Step 12: Check the stringfiles and corresponding output files
+1. Troubleshooting and FAQS
+1. References
+
+# Overview
+
+Sample tutorial files can be found under the tutorial folder: https://github.com/ZimmermanGroup/ZStruct/tree/master/tutorial
+
+# Installation
+
+# Initial setup
 Required input:
 
 * Optimized reactant structures (see “Molecular growing string” > “geometry optimization” tutorial)
