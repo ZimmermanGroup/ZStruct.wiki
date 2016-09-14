@@ -84,7 +84,7 @@ Setup should look as follows:
 ### Step 5: Check the LIMITS file
 * Make sure that every atom in your reactants is listed
 * Ensure that the maximum and minimum number of connections are reasonable
-* Make sure that the maximum number of atoms (bottom line) is larger than the total number of atoms in your reactant structures combined. [LIMITS](ZStruct/blob/master/tutorial/LIMITS)
+* Make sure that the maximum number of atoms (bottom line) is larger than the total number of atoms in your reactant structures combined. [LIMITS](ZStruct/master/tutorial/LIMITS)
 * In the file (shown above) the elements are listed followed by the minimum then maximum number of connections allowed for that element.
 * The bottom lines contain the maximum number of atoms ZStruct2 will put into an initial#.xyz file.
 
