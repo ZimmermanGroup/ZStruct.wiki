@@ -1,7 +1,6 @@
 # Welcome to the ZStruct-2 wiki!
 
 1. Overview
-1. Installation
 1. Initial Setup
     + Step 1: Copy optimized reactant geometries to respective react.xyz files
     + Step 2: Generate frozen.xyz files for each reactant using the makefrozen executable
@@ -21,8 +20,6 @@
 # Overview
 
 Sample tutorial files can be found under the tutorial folder: https://github.com/ZimmermanGroup/ZStruct/tree/master/tutorial
-
-# Installation
 
 # Initial setup
 Required input:
